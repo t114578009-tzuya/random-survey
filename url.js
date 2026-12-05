@@ -7,13 +7,14 @@
  */
 
 
+
 const urls = [
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R01'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R02'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R03'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R04'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R05'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R06'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R07'
-	'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R08'
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R01',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R02',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R03',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R04',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R05',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R06',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R07',
+  'https://docs.google.com/forms/d/e/1FAIpQLSdXJqWG-xEbCu4atvfNBfk5hSMfmx9UwGPy3GbWG7_Gm8werQ/viewform?usp=pp_url&entry.1850929534=R08'
 ];
